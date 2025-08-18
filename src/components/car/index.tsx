@@ -36,7 +36,7 @@ const Car = () => {
         { id: updatingCar.id, data: formData },
         {
           onSuccess: () => {
-            toast.success("Car created successfully");
+            toast.success("Car updated successfully");
             return setFormData(initialState);
           },
         }
@@ -44,7 +44,7 @@ const Car = () => {
     } else {
       addOneCar.mutate(formData, {
         onSuccess: () => {
-          toast("Car updated successfully");
+          toast("Car created successfully");
           return setFormData(initialState);
         },
       });
