@@ -1,7 +1,6 @@
-/* eslint-disable react-hooks/rules-of-hooks */
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
-import { api } from "..";
 import type { ICar } from "../../types";
+import { api } from "..";
 
 export const carKey = "car-key";
 

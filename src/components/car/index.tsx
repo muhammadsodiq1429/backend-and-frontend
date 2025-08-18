@@ -187,3 +187,4 @@ const Car = () => {
 };
 
 export default memo(Car);
+"corrected"
